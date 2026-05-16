@@ -1,0 +1,6 @@
+transaction_id,account_id,kind,amount,counterparty,description,created_at
+TXN001,ACC1001,deposit,50000,EMPLOYER,Salary credit,2026-05-16T09:00:00
+TXN002,ACC1001,withdrawal,2500,ATM-22,Cash withdrawal,2026-05-16T10:15:00
+TXN003,ACC1002,deposit,150000,BUSINESS-CLIENT,Invoice payment,2026-05-16T11:30:00
+TXN004,ACC1002,transfer,98000,UNKNOWN-WALLET,Large transfer,2026-05-16T12:00:00
+TXN005,ACC1001,withdrawal,70000,ATM-91,Large cash withdrawal,2026-05-16T12:05:00

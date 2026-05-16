@@ -1,0 +1,5 @@
+# No external packages are required for the base prototype.
+# Optional future additions:
+# openai
+# pandas
+# scikit-learn
